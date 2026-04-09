@@ -1,0 +1,511 @@
+﻿Product Code,Product Name,Category,Price,Stock,Product Description
+P0001,Product_1,ElecTronics,363.54,-3,Use Data Validation under the Data tab to restrict input types.
+P0002,Product_2,Electronics,906.15,40,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0003,Product_3,FOOD,234.14,26,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0004,Product_4,Clothing,903.5,69,Let me know if you’d like further guidance on implementing these steps!
+,,,,,
+,,,,,
+P0005,Product_5,Furniture,352.9,87,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0006,Product_6,ElecTronics,549.18,31,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0007,Product_7,FOOD,222.56,59,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0008,Product_8,Electronics,969.7,78,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0009,Product_9,Stationery,321.88,92,"In Excel, go to Data > Remove Duplicates."
+,,,,,
+,,,,,
+P0010,Product_10,FOOD,230.28,-5,Identify duplicate rows based on Product_ID or Product_Name.
+P0011,Product_11,FOOD,763.66,22,Use Data Validation under the Data tab to restrict input types.
+P0012,Product_12,Electronics,368.76,45,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0013,Product_13,StationeRY,669.92,87,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0014,Product_14,FOOD,914.74,-1,Let me know if you’d like further guidance on implementing these steps!
+P0015,Product_15,Stationery,137.79,78,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0016,Product_16,Furniture,840.84,39,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+,,,,,
+,,,,,
+,,,,,
+P0017,Product_17,StationeRY,784.71,96,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0018,Product_18,Electronics,588.75,51,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0019,Product_19,Electronics,227.05,8,"In Excel, go to Data > Remove Duplicates."
+P0020,Product_20,StationeRY,944.43,97,Identify duplicate rows based on Product_ID or Product_Name.
+P0021,Product_21,Furniture,763.27,85,Use Data Validation under the Data tab to restrict input types.
+P0022,Product_22,Clothing,262.69,38,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0023,Product_23,Electronics,705.49,40,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0024,Product_24,Stationery,531.58,42,Let me know if you’d like further guidance on implementing these steps!
+P0025,Product_25,Clothing,187.08,34,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0026,Product_26,Stationery,843.67,46,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+,,,,,
+,,,,,
+,,,,,
+P0027,Product_27,Stationery,434,74,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0028,Product_28,Food,566.44,11,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0029,Product_29,Food,448.08,77,"In Excel, go to Data > Remove Duplicates."
+P0030,Product_30,Food,142.6,64,Identify duplicate rows based on Product_ID or Product_Name.
+P0031,Product_31,Electronics,430.97,0,Use Data Validation under the Data tab to restrict input types.
+P0032,Product_32,Electronics,508.75,40,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0033,Product_33,Clothing,421.87,64,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0034,Product_34,Furniture,736,74,Let me know if you’d like further guidance on implementing these steps!
+P0035,Product_35,Furniture,269.37,8,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0036,Product_36,Stationery,79.55,18,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0037,Product_37,Electronics,319.07,19,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0038,Product_38,Stationery,720.06,95,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0039,Product_39,Furniture,760.24,48,"In Excel, go to Data > Remove Duplicates."
+P0040,Product_40,Food,768.09,-4,Identify duplicate rows based on Product_ID or Product_Name.
+P0041,Product_41,Electronics,108.44,-10,Use Data Validation under the Data tab to restrict input types.
+P0042,Product_42,Stationery,779.74,53,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0043,Product_43,Furniture,636.39,46,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0044,Product_44,Furniture,191.12,40,Let me know if you’d like further guidance on implementing these steps!
+P0045,Product_45,Clothing,990.39,49,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0046,Product_46,Furniture,797.12,63,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0047,Product_47,Food,635.09,73,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0048,Product_48,Clothing,394.76,15,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0049,Product_49,Clothing,291.57,45,"In Excel, go to Data > Remove Duplicates."
+P0050,Product_50,Food,451.98,16,Identify duplicate rows based on Product_ID or Product_Name.
+P0051,Product_51,Electronics,699.79,74,Use Data Validation under the Data tab to restrict input types.
+P0052,Product_52,Electronics,844.49,42,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0053,Product_53,Food,733.54,84,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0054,Product_54,Food,652.5,97,Let me know if you’d like further guidance on implementing these steps!
+P0055,Product_55,Clothing,195.42,50,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0056,Product_56,Clothing,695.68,28,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0057,Product_57,Stationery,585.2,67,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0058,Product_58,Clothing,607.81,76,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0059,Product_59,Furniture,367.37,56,"In Excel, go to Data > Remove Duplicates."
+P0060,Product_60,Food,474,48,Identify duplicate rows based on Product_ID or Product_Name.
+P0061,Product_61,Stationery,679.73,91,Use Data Validation under the Data tab to restrict input types.
+P0062,Product_62,Clothing,492.24,-8,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0063,Product_63,Stationery,823.49,6,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0064,Product_64,Furniture,117.4,-5,Let me know if you’d like further guidance on implementing these steps!
+P0065,Product_65,Furniture,628.93,8,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0066,Product_66,Stationery,678.41,54,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0067,Product_67,Food,135.61,57,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0068,Product_68,Food,465.71,64,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0069,Product_69,Clothing,225.49,67,"In Excel, go to Data > Remove Duplicates."
+P0070,Product_70,Electronics,431.57,9,Identify duplicate rows based on Product_ID or Product_Name.
+P0071,Product_71,Food,230.14,56,Use Data Validation under the Data tab to restrict input types.
+P0072,Product_72,Food,955.7,63,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0073,Product_73,Clothing,270.33,66,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0074,Product_74,Furniture,411.36,74,Let me know if you’d like further guidance on implementing these steps!
+P0075,Product_75,Clothing,132.56,4,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0076,Product_76,Furniture,527.69,97,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0077,Product_77,Stationery,580.25,21,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0078,Product_78,Electronics,626.32,65,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0079,Product_79,Stationery,828.12,84,"In Excel, go to Data > Remove Duplicates."
+P0080,Product_80,Electronics,219.41,18,Identify duplicate rows based on Product_ID or Product_Name.
+P0081,Product_81,Food,490.56,4,Use Data Validation under the Data tab to restrict input types.
+P0082,Product_82,Food,72.93,1,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0083,Product_83,Electronics,792.19,41,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0084,Product_84,Furniture,329.11,68,Let me know if you’d like further guidance on implementing these steps!
+P0085,Product_85,Furniture,536.46,25,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0086,Product_86,Clothing,112.84,67,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0087,Product_87,Electronics,340.83,9,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0088,Product_88,Furniture,995.34,77,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0089,Product_89,Furniture,769.9,99,"In Excel, go to Data > Remove Duplicates."
+P0090,Product_90,Electronics,475.06,95,Identify duplicate rows based on Product_ID or Product_Name.
+P0091,Product_91,Furniture,984.78,59,Use Data Validation under the Data tab to restrict input types.
+P0092,Product_92,Furniture,827.37,39,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0093,Product_93,Clothing,583.88,20,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0094,Product_94,Food,147.42,68,Let me know if you’d like further guidance on implementing these steps!
+P0095,Product_95,Food,728.6,30,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0096,Product_96,Stationery,590.16,63,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0097,Product_97,Electronics,889.08,9,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0098,Product_98,Food,57.22,34,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0099,Product_99,Electronics,401.24,43,"In Excel, go to Data > Remove Duplicates."
+P0100,Product_100,Furniture,796.33,99,Identify duplicate rows based on Product_ID or Product_Name.
+P0101,Product_101,Clothing,802.31,97,Use Data Validation under the Data tab to restrict input types.
+P0102,Product_102,Electronics,612.07,25,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0103,Product_103,Food,366.32,12,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0104,Product_104,Clothing,241.28,21,Let me know if you’d like further guidance on implementing these steps!
+P0105,Product_105,Clothing,55.88,11,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0106,Product_106,Stationery,876.55,-9,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0107,Product_107,Food,411.54,98,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0108,Product_108,Clothing,756.41,63,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0109,Product_109,Stationery,302.37,75,"In Excel, go to Data > Remove Duplicates."
+P0110,Product_110,Stationery,510.18,86,Identify duplicate rows based on Product_ID or Product_Name.
+P0111,Product_111,Furniture,220.09,82,Use Data Validation under the Data tab to restrict input types.
+P0112,Product_112,Stationery,601.62,42,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0113,Product_113,Electronics,919.78,90,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0114,Product_114,Food,290.59,55,Let me know if you’d like further guidance on implementing these steps!
+P0115,Product_115,Electronics,237.22,42,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0116,Product_116,Clothing,100.65,84,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0117,Product_117,Electronics,274.7,96,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0118,Product_118,Stationery,524.96,62,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0119,Product_119,Electronics,794.42,25,"In Excel, go to Data > Remove Duplicates."
+P0120,Product_120,Stationery,466.35,36,Identify duplicate rows based on Product_ID or Product_Name.
+P0121,Product_121,Electronics,304.88,68,Use Data Validation under the Data tab to restrict input types.
+P0122,Product_122,Electronics,134.71,45,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0123,Product_123,Furniture,458.52,76,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0124,Product_124,Food,892.51,80,Let me know if you’d like further guidance on implementing these steps!
+P0125,Product_125,Clothing,884.02,41,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0126,Product_126,Electronics,987.58,84,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0127,Product_127,Clothing,377.17,94,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0128,Product_128,Clothing,163.44,12,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0129,Product_129,Food,328.15,70,"In Excel, go to Data > Remove Duplicates."
+P0130,Product_130,Electronics,73.71,78,Identify duplicate rows based on Product_ID or Product_Name.
+P0131,Product_131,Electronics,140.4,32,Use Data Validation under the Data tab to restrict input types.
+P0132,Product_132,Food,212.57,13,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0133,Product_133,Food,949.27,94,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0134,Product_134,Electronics,497.68,-2,Let me know if you’d like further guidance on implementing these steps!
+P0135,Product_135,Stationery,603.72,45,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0136,Product_136,Food,229.05,-8,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0137,Product_137,Food,704,68,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0138,Product_138,Food,187.68,64,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0139,Product_139,Furniture,794.47,85,"In Excel, go to Data > Remove Duplicates."
+P0140,Product_140,Stationery,113.89,-2,Identify duplicate rows based on Product_ID or Product_Name.
+P0141,Product_141,Electronics,579.39,62,Use Data Validation under the Data tab to restrict input types.
+P0142,Product_142,Stationery,681.47,24,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0143,Product_143,Stationery,86.67,14,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0144,Product_144,Furniture,380.33,38,Let me know if you’d like further guidance on implementing these steps!
+P0145,Product_145,Clothing,684.58,52,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0146,Product_146,Furniture,618.17,28,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0147,Product_147,Furniture,156.01,88,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0148,Product_148,Clothing,515.31,55,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0149,Product_149,Stationery,696.43,53,"In Excel, go to Data > Remove Duplicates."
+P0150,Product_150,Furniture,179.42,43,Identify duplicate rows based on Product_ID or Product_Name.
+P0151,Product_151,Food,129.48,94,Use Data Validation under the Data tab to restrict input types.
+P0152,Product_152,Electronics,447.07,45,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0153,Product_153,Food,223.62,71,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0154,Product_154,Furniture,183.53,91,Let me know if you’d like further guidance on implementing these steps!
+P0155,Product_155,Food,183.46,21,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0156,Product_156,Electronics,516.53,8,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0157,Product_157,Clothing,87.03,59,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0158,Product_158,Electronics,685.79,41,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0159,Product_159,Furniture,729.48,53,"In Excel, go to Data > Remove Duplicates."
+P0160,Product_160,Clothing,597.36,97,Identify duplicate rows based on Product_ID or Product_Name.
+P0161,Product_161,Food,529.06,93,Use Data Validation under the Data tab to restrict input types.
+P0162,Product_162,Electronics,558.6,83,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0163,Product_163,Food,154.3,51,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0164,Product_164,Electronics,458.38,64,Let me know if you’d like further guidance on implementing these steps!
+P0165,Product_165,Furniture,297.58,60,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0166,Product_166,Food,579.45,66,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0167,Product_167,Clothing,182.71,62,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0168,Product_168,Electronics,119.27,22,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0169,Product_169,Stationery,60.27,33,"In Excel, go to Data > Remove Duplicates."
+P0170,Product_170,Food,200.96,97,Identify duplicate rows based on Product_ID or Product_Name.
+P0171,Product_171,Stationery,75.96,51,Use Data Validation under the Data tab to restrict input types.
+P0172,Product_172,Electronics,834.87,62,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0173,Product_173,Clothing,798.81,69,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0174,Product_174,Electronics,107.67,21,Let me know if you’d like further guidance on implementing these steps!
+P0175,Product_175,Electronics,670.38,74,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0176,Product_176,Clothing,278.58,-2,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0177,Product_177,Clothing,825.88,28,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0178,Product_178,Furniture,747.94,80,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0179,Product_179,Stationery,800.03,91,"In Excel, go to Data > Remove Duplicates."
+P0180,Product_180,Electronics,429.74,65,Identify duplicate rows based on Product_ID or Product_Name.
+P0181,Product_181,Stationery,363.5,35,Use Data Validation under the Data tab to restrict input types.
+P0182,Product_182,Electronics,838.3,62,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0183,Product_183,Furniture,967.51,-7,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0184,Product_184,Clothing,965.71,15,Let me know if you’d like further guidance on implementing these steps!
+P0185,Product_185,Clothing,392.8,80,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0186,Product_186,Food,121.02,63,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0187,Product_187,Electronics,369.8,75,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0188,Product_188,Food,68.9,48,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0189,Product_189,Furniture,130.28,-9,"In Excel, go to Data > Remove Duplicates."
+P0190,Product_190,Clothing,825.3,11,Identify duplicate rows based on Product_ID or Product_Name.
+P0191,Product_191,Furniture,510.2,31,Use Data Validation under the Data tab to restrict input types.
+P0192,Product_192,Stationery,423.57,96,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0193,Product_193,Electronics,582.75,19,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0194,Product_194,Electronics,756.21,57,Let me know if you’d like further guidance on implementing these steps!
+P0195,Product_195,Electronics,104.9,48,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0196,Product_196,Food,288.79,50,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0197,Product_197,Clothing,341.27,9,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0198,Product_198,Stationery,119.78,90,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0199,Product_199,Electronics,935.99,5,"In Excel, go to Data > Remove Duplicates."
+P0200,Product_200,Stationery,137.57,29,Identify duplicate rows based on Product_ID or Product_Name.
+P0201,Product_201,Electronics,436.32,52,Use Data Validation under the Data tab to restrict input types.
+P0202,Product_202,Food,590.45,40,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0203,Product_203,Clothing,632.98,39,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0204,Product_204,Electronics,667.69,87,Let me know if you’d like further guidance on implementing these steps!
+P0205,Product_205,Clothing,352.73,17,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0206,Product_206,Stationery,369.53,27,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0207,Product_207,Clothing,72.6,68,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0208,Product_208,Electronics,280.36,51,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0209,Product_209,Clothing,771.91,12,"In Excel, go to Data > Remove Duplicates."
+P0210,Product_210,Food,827.87,-4,Identify duplicate rows based on Product_ID or Product_Name.
+P0211,Product_211,Food,538.17,84,Use Data Validation under the Data tab to restrict input types.
+P0212,Product_212,Furniture,997,18,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0213,Product_213,Clothing,999.58,18,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0214,Product_214,Stationery,61.74,71,Let me know if you’d like further guidance on implementing these steps!
+P0215,Product_215,Electronics,199.87,37,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0216,Product_216,Electronics,106.32,64,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0217,Product_217,Clothing,328.43,71,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0218,Product_218,Electronics,737.53,-5,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0219,Product_219,Electronics,94.08,70,"In Excel, go to Data > Remove Duplicates."
+P0220,Product_220,Stationery,779.68,85,Identify duplicate rows based on Product_ID or Product_Name.
+P0221,Product_221,Electronics,236.65,27,Use Data Validation under the Data tab to restrict input types.
+P0222,Product_222,Electronics,200.81,31,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0223,Product_223,Clothing,457.29,84,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0224,Product_224,Electronics,584.57,57,Let me know if you’d like further guidance on implementing these steps!
+P0225,Product_225,Electronics,355.77,91,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0226,Product_226,Stationery,352.16,10,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0227,Product_227,Food,223.48,31,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0228,Product_228,Stationery,780.48,57,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0229,Product_229,Food,353.1,84,"In Excel, go to Data > Remove Duplicates."
+P0230,Product_230,Stationery,919.1,62,Identify duplicate rows based on Product_ID or Product_Name.
+P0231,Product_231,Clothing,411.71,97,Use Data Validation under the Data tab to restrict input types.
+P0232,Product_232,Food,933.06,81,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0233,Product_233,Stationery,126.73,18,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0234,Product_234,Clothing,321.53,38,Let me know if you’d like further guidance on implementing these steps!
+P0235,Product_235,Food,609.57,52,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0236,Product_236,Clothing,656.77,5,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0237,Product_237,Furniture,560.68,38,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0238,Product_238,Food,453.13,96,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0239,Product_239,Electronics,485.92,49,"In Excel, go to Data > Remove Duplicates."
+P0240,Product_240,Stationery,187.02,88,Identify duplicate rows based on Product_ID or Product_Name.
+P0241,Product_241,Stationery,946.65,40,Use Data Validation under the Data tab to restrict input types.
+P0242,Product_242,Electronics,915.71,75,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0243,Product_243,Electronics,232.59,6,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0244,Product_244,Furniture,164.48,90,Let me know if you’d like further guidance on implementing these steps!
+P0245,Product_245,Electronics,124.29,37,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0246,Product_246,Food,285.76,10,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0247,Product_247,Electronics,677.85,43,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0248,Product_248,Electronics,555.08,93,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0249,Product_249,Electronics,665.57,76,"In Excel, go to Data > Remove Duplicates."
+P0250,Product_250,Stationery,946.31,29,Identify duplicate rows based on Product_ID or Product_Name.
+P0251,Product_251,Furniture,381.53,-8,Use Data Validation under the Data tab to restrict input types.
+P0252,Product_252,Furniture,993.37,-4,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0253,Product_253,Electronics,503.74,36,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0254,Product_254,Electronics,379.61,-1,Let me know if you’d like further guidance on implementing these steps!
+P0255,Product_255,Clothing,714.28,2,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0256,Product_256,Electronics,658.58,46,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0257,Product_257,Clothing,515.22,34,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0258,Product_258,Clothing,203.71,62,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0259,Product_259,Clothing,628.94,64,"In Excel, go to Data > Remove Duplicates."
+P0260,Product_260,Food,388.72,95,Identify duplicate rows based on Product_ID or Product_Name.
+P0261,Product_261,Furniture,114.38,89,Use Data Validation under the Data tab to restrict input types.
+P0262,Product_262,Clothing,963.67,67,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0263,Product_263,Furniture,119.73,33,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0264,Product_264,Stationery,360.15,47,Let me know if you’d like further guidance on implementing these steps!
+P0265,Product_265,Clothing,976.24,55,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0266,Product_266,Food,797.81,85,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0267,Product_267,Stationery,210.18,82,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0268,Product_268,Food,449.69,4,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0269,Product_269,Furniture,256.45,69,"In Excel, go to Data > Remove Duplicates."
+P0270,Product_270,Furniture,187.52,71,Identify duplicate rows based on Product_ID or Product_Name.
+P0271,Product_271,Stationery,124.46,25,Use Data Validation under the Data tab to restrict input types.
+P0272,Product_272,Furniture,312.91,47,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0273,Product_273,Electronics,989.84,-6,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0274,Product_274,Electronics,417.69,54,Let me know if you’d like further guidance on implementing these steps!
+P0275,Product_275,Food,610.87,32,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0276,Product_276,Stationery,719.3,68,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0277,Product_277,Clothing,554.79,76,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0278,Product_278,Furniture,865.73,48,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0279,Product_279,Stationery,95.29,97,"In Excel, go to Data > Remove Duplicates."
+P0280,Product_280,Furniture,276.59,86,Identify duplicate rows based on Product_ID or Product_Name.
+P0281,Product_281,Clothing,192.63,-4,Use Data Validation under the Data tab to restrict input types.
+P0282,Product_282,Stationery,966.13,53,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0283,Product_283,Clothing,195.15,45,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0284,Product_284,Electronics,603.51,26,Let me know if you’d like further guidance on implementing these steps!
+P0285,Product_285,Electronics,403.91,95,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0286,Product_286,Electronics,84.93,43,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0287,Product_287,Clothing,964.55,-9,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0288,Product_288,Electronics,547.49,94,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0289,Product_289,Stationery,830.77,7,"In Excel, go to Data > Remove Duplicates."
+P0290,Product_290,Furniture,604.09,6,Identify duplicate rows based on Product_ID or Product_Name.
+P0291,Product_291,Stationery,84.84,77,Use Data Validation under the Data tab to restrict input types.
+P0292,Product_292,Electronics,925.89,11,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0293,Product_293,Furniture,720.77,65,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0294,Product_294,Furniture,943.6,21,Let me know if you’d like further guidance on implementing these steps!
+P0295,Product_295,Food,838.11,74,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0296,Product_296,Electronics,549.2,52,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0297,Product_297,Clothing,514.67,13,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0298,Product_298,Electronics,477.28,17,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0299,Product_299,Clothing,767.76,84,"In Excel, go to Data > Remove Duplicates."
+P0300,Product_300,Furniture,584.52,-7,Identify duplicate rows based on Product_ID or Product_Name.
+P0301,Product_301,Furniture,624.82,92,Use Data Validation under the Data tab to restrict input types.
+P0302,Product_302,Stationery,324.96,18,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0303,Product_303,Furniture,337.88,7,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0304,Product_304,Furniture,542.5,70,Let me know if you’d like further guidance on implementing these steps!
+P0305,Product_305,Electronics,986.72,94,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0306,Product_306,Food,103.69,41,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0307,Product_307,Stationery,367.49,31,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0308,Product_308,Food,958.77,22,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0309,Product_309,Stationery,328,68,"In Excel, go to Data > Remove Duplicates."
+P0310,Product_310,Stationery,909.59,15,Identify duplicate rows based on Product_ID or Product_Name.
+P0311,Product_311,Food,358.53,35,Use Data Validation under the Data tab to restrict input types.
+P0312,Product_312,Electronics,709.05,47,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0313,Product_313,Furniture,894.49,6,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0314,Product_314,Clothing,719.34,44,Let me know if you’d like further guidance on implementing these steps!
+P0315,Product_315,Furniture,407.29,98,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0316,Product_316,Food,754.38,24,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0317,Product_317,Electronics,958.09,84,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0318,Product_318,Electronics,458.26,42,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0319,Product_319,Furniture,793.08,-2,"In Excel, go to Data > Remove Duplicates."
+P0320,Product_320,Food,954.81,15,Identify duplicate rows based on Product_ID or Product_Name.
+P0321,Product_321,Food,510.13,47,Use Data Validation under the Data tab to restrict input types.
+P0322,Product_322,Furniture,188.34,95,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0323,Product_323,Electronics,184.92,60,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0324,Product_324,Electronics,550.88,99,Let me know if you’d like further guidance on implementing these steps!
+P0325,Product_325,Clothing,735.53,-9,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0326,Product_326,Clothing,904.83,3,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0327,Product_327,Food,880.99,78,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0328,Product_328,Food,73.87,72,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0329,Product_329,Furniture,894.91,8,"In Excel, go to Data > Remove Duplicates."
+P0330,Product_330,Clothing,572.44,72,Identify duplicate rows based on Product_ID or Product_Name.
+P0331,Product_331,Furniture,648.57,26,Use Data Validation under the Data tab to restrict input types.
+P0332,Product_332,Stationery,736.3,-6,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0333,Product_333,Clothing,777.31,90,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0334,Product_334,Furniture,693.46,75,Let me know if you’d like further guidance on implementing these steps!
+P0335,Product_335,Furniture,547.19,30,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0336,Product_336,Furniture,729.63,9,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0337,Product_337,Electronics,287.58,45,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0338,Product_338,Stationery,222.73,62,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0339,Product_339,Furniture,871.83,71,"In Excel, go to Data > Remove Duplicates."
+P0340,Product_340,Food,236.7,74,Identify duplicate rows based on Product_ID or Product_Name.
+P0341,Product_341,Furniture,963.67,23,Use Data Validation under the Data tab to restrict input types.
+P0342,Product_342,Furniture,963.39,67,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0343,Product_343,Food,385.63,-5,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0344,Product_344,Furniture,596.26,-2,Let me know if you’d like further guidance on implementing these steps!
+P0345,Product_345,Electronics,656.03,5,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0346,Product_346,Furniture,860.38,4,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0347,Product_347,Stationery,218.11,1,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0348,Product_348,Furniture,869.7,84,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0349,Product_349,Clothing,963.7,4,"In Excel, go to Data > Remove Duplicates."
+P0350,Product_350,Furniture,418.92,50,Identify duplicate rows based on Product_ID or Product_Name.
+P0351,Product_351,Furniture,261.97,-4,Use Data Validation under the Data tab to restrict input types.
+P0352,Product_352,Clothing,602.94,37,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0353,Product_353,Clothing,816.26,8,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0354,Product_354,Stationery,211.36,42,Let me know if you’d like further guidance on implementing these steps!
+P0355,Product_355,Clothing,429.86,58,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0356,Product_356,Furniture,891.65,9,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0357,Product_357,Clothing,683.23,47,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0358,Product_358,Furniture,365.1,80,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0359,Product_359,Clothing,608.1,-2,"In Excel, go to Data > Remove Duplicates."
+P0360,Product_360,Clothing,495.37,35,Identify duplicate rows based on Product_ID or Product_Name.
+P0361,Product_361,Electronics,999.62,82,Use Data Validation under the Data tab to restrict input types.
+P0362,Product_362,Furniture,810.19,25,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0363,Product_363,Food,688.72,45,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0364,Product_364,Clothing,804.4,88,Let me know if you’d like further guidance on implementing these steps!
+P0365,Product_365,Electronics,501.69,70,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0366,Product_366,Electronics,863.92,17,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0367,Product_367,Stationery,653.04,43,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0368,Product_368,Electronics,287.69,8,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0369,Product_369,Electronics,175.63,3,"In Excel, go to Data > Remove Duplicates."
+P0370,Product_370,Electronics,650.97,34,Identify duplicate rows based on Product_ID or Product_Name.
+P0371,Product_371,Electronics,778.01,75,Use Data Validation under the Data tab to restrict input types.
+P0372,Product_372,Clothing,358.25,61,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0373,Product_373,Clothing,323,-8,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0374,Product_374,Stationery,384.14,15,Let me know if you’d like further guidance on implementing these steps!
+P0375,Product_375,Stationery,952.49,89,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0376,Product_376,Stationery,628.48,27,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0377,Product_377,Food,827.56,92,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0378,Product_378,Clothing,695.98,57,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0379,Product_379,Furniture,902.33,46,"In Excel, go to Data > Remove Duplicates."
+P0380,Product_380,Clothing,420.41,58,Identify duplicate rows based on Product_ID or Product_Name.
+P0381,Product_381,Clothing,798.08,97,Use Data Validation under the Data tab to restrict input types.
+P0382,Product_382,Furniture,468.78,-5,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0383,Product_383,Furniture,846.18,37,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0384,Product_384,Food,668.87,82,Let me know if you’d like further guidance on implementing these steps!
+P0385,Product_385,Clothing,285.81,1,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0386,Product_386,Electronics,901.5,62,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0387,Product_387,Electronics,228.39,-7,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0388,Product_388,Clothing,905.74,59,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0389,Product_389,Furniture,821.84,74,"In Excel, go to Data > Remove Duplicates."
+P0390,Product_390,Stationery,99.42,92,Identify duplicate rows based on Product_ID or Product_Name.
+P0391,Product_391,Electronics,888.88,1,Use Data Validation under the Data tab to restrict input types.
+P0392,Product_392,Stationery,513.07,64,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0393,Product_393,Stationery,145.58,-4,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0394,Product_394,Electronics,958.08,13,Let me know if you’d like further guidance on implementing these steps!
+P0395,Product_395,Food,357.59,21,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0396,Product_396,Food,371.86,54,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0397,Product_397,Electronics,466.12,37,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0398,Product_398,Electronics,822.82,84,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0399,Product_399,Furniture,759.65,75,"In Excel, go to Data > Remove Duplicates."
+P0400,Product_400,Clothing,715.03,-6,Identify duplicate rows based on Product_ID or Product_Name.
+P0401,Product_401,Food,960.29,23,Use Data Validation under the Data tab to restrict input types.
+P0402,Product_402,Food,499.52,48,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0403,Product_403,Food,931.21,2,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0404,Product_404,Electronics,931.88,53,Let me know if you’d like further guidance on implementing these steps!
+P0405,Product_405,Stationery,895.39,78,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0406,Product_406,Furniture,736.04,-9,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0407,Product_407,Electronics,315.91,63,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0408,Product_408,Food,390.05,70,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0409,Product_409,Furniture,86.41,64,"In Excel, go to Data > Remove Duplicates."
+P0410,Product_410,Stationery,297.97,41,Identify duplicate rows based on Product_ID or Product_Name.
+P0411,Product_411,Stationery,982.28,14,Use Data Validation under the Data tab to restrict input types.
+P0412,Product_412,Furniture,229.63,-7,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0413,Product_413,Stationery,324.85,8,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0414,Product_414,Furniture,380.52,49,Let me know if you’d like further guidance on implementing these steps!
+P0415,Product_415,Electronics,877.99,30,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0416,Product_416,Food,938.45,53,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0417,Product_417,Clothing,713.93,47,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0418,Product_418,Clothing,352.05,79,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0419,Product_419,Food,471.7,61,"In Excel, go to Data > Remove Duplicates."
+P0420,Product_420,Stationery,384.83,39,Identify duplicate rows based on Product_ID or Product_Name.
+P0421,Product_421,Clothing,925.55,78,Use Data Validation under the Data tab to restrict input types.
+P0422,Product_422,Stationery,524.37,-3,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0423,Product_423,Furniture,915.99,39,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0424,Product_424,Food,88.13,84,Let me know if you’d like further guidance on implementing these steps!
+P0425,Product_425,Clothing,586.4,37,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0426,Product_426,Electronics,403.36,4,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0427,Product_427,Furniture,931.83,82,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0428,Product_428,Electronics,786.65,51,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0429,Product_429,Furniture,104.1,26,"In Excel, go to Data > Remove Duplicates."
+P0430,Product_430,Furniture,792.62,-1,Identify duplicate rows based on Product_ID or Product_Name.
+P0431,Product_431,Furniture,772.48,78,Use Data Validation under the Data tab to restrict input types.
+P0432,Product_432,Food,251.37,73,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0433,Product_433,Stationery,697.04,77,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0434,Product_434,Food,954.59,52,Let me know if you’d like further guidance on implementing these steps!
+P0435,Product_435,Clothing,763.67,52,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0436,Product_436,Food,260.13,27,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0437,Product_437,Stationery,167.31,-1,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0438,Product_438,Clothing,476.71,16,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0439,Product_439,Food,821.49,2,"In Excel, go to Data > Remove Duplicates."
+P0440,Product_440,Furniture,355.44,37,Identify duplicate rows based on Product_ID or Product_Name.
+P0441,Product_441,Stationery,484.2,96,Use Data Validation under the Data tab to restrict input types.
+P0442,Product_442,Furniture,909.45,0,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0443,Product_443,Food,219.38,96,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0444,Product_444,Furniture,498.82,51,Let me know if you’d like further guidance on implementing these steps!
+P0445,Product_445,Furniture,266.78,72,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0446,Product_446,Stationery,171.68,67,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0447,Product_447,Clothing,328.08,67,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0448,Product_448,Food,733.66,30,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0449,Product_449,Furniture,958.9,65,"In Excel, go to Data > Remove Duplicates."
+P0450,Product_450,Stationery,644.04,51,Identify duplicate rows based on Product_ID or Product_Name.
+P0451,Product_451,Electronics,752.65,79,Use Data Validation under the Data tab to restrict input types.
+P0452,Product_452,Electronics,661.07,32,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0453,Product_453,Food,122.17,-10,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0454,Product_454,Clothing,788.1,87,Let me know if you’d like further guidance on implementing these steps!
+P0455,Product_455,Electronics,525.85,88,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0456,Product_456,Electronics,880.15,3,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0457,Product_457,Electronics,797.5,55,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0458,Product_458,Stationery,714.46,60,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0459,Product_459,Clothing,246.84,62,"In Excel, go to Data > Remove Duplicates."
+P0460,Product_460,Food,747.89,73,Identify duplicate rows based on Product_ID or Product_Name.
+P0461,Product_461,Electronics,412.17,49,Use Data Validation under the Data tab to restrict input types.
+P0462,Product_462,Furniture,208.83,37,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0463,Product_463,Electronics,945.09,31,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0464,Product_464,Furniture,697.99,52,Let me know if you’d like further guidance on implementing these steps!
+P0465,Product_465,Clothing,438.87,98,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0466,Product_466,Electronics,933.13,-9,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0467,Product_467,Food,212.2,26,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0468,Product_468,Stationery,775.72,89,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0469,Product_469,Stationery,548.39,46,"In Excel, go to Data > Remove Duplicates."
+P0470,Product_470,Food,715.81,28,Identify duplicate rows based on Product_ID or Product_Name.
+P0471,Product_471,Electronics,910.29,72,Use Data Validation under the Data tab to restrict input types.
+P0472,Product_472,Clothing,916.16,31,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0473,Product_473,Furniture,390.05,7,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0474,Product_474,Clothing,972.19,57,Let me know if you’d like further guidance on implementing these steps!
+P0475,Product_475,Food,469.35,11,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0476,Product_476,Clothing,954.63,-7,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0477,Product_477,Electronics,555.6,-8,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0478,Product_478,Furniture,223.33,19,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0479,Product_479,Electronics,228.16,82,"In Excel, go to Data > Remove Duplicates."
+P0480,Product_480,Food,624.48,20,Identify duplicate rows based on Product_ID or Product_Name.
+P0481,Product_481,Clothing,849.96,88,Use Data Validation under the Data tab to restrict input types.
+P0482,Product_482,Furniture,835.6,41,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0483,Product_483,Clothing,262.29,47,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0484,Product_484,Food,515.14,-8,Let me know if you’d like further guidance on implementing these steps!
+P0485,Product_485,Furniture,869.96,15,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0486,Product_486,Clothing,522.67,76,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0487,Product_487,Food,357.51,96,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0488,Product_488,Clothing,316.04,68,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0489,Product_489,Electronics,637.07,-8,"In Excel, go to Data > Remove Duplicates."
+P0490,Product_490,Stationery,767.59,4,Identify duplicate rows based on Product_ID or Product_Name.
+P0491,Product_491,Furniture,105.85,22,Use Data Validation under the Data tab to restrict input types.
+P0492,Product_492,Food,101.25,0,"Ensure Price and Quantity_Available are numeric, and Rating is a decimal."
+P0493,Product_493,Clothing,711.14,16,Highlight unnecessary columns and delete them or hide them if required for later use.
+P0494,Product_494,Food,260.72,-4,Let me know if you’d like further guidance on implementing these steps!
+P0495,Product_495,Electronics,732.11,49,Use conditional formatting to highlight outliers or filter using IF formulas or slicers.
+P0496,Product_496,Electronics,408.03,78,"Correct spelling or category mismatches (e.g., ""Laptops"" vs. ""Laptop"")."
+P0497,Product_497,Food,273.8,51,"Ensure consistent case for Product_Name (e.g., capitalize each word)."
+P0498,Product_498,Food,424.2,18,"Fill missing values with appropriate replacements (e.g., average price or a placeholder)."
+P0499,Product_499,Clothing,468.88,83,"In Excel, go to Data > Remove Duplicates."
+P0500,Product_500,Food,975.37,38,Identify duplicate rows based on Product_ID or Product_Name.
